@@ -25,7 +25,7 @@ const projects = [
     ],
     tech: ['Flutter', 'Machine Learning', 'Firebase'],
     note: "A clinical decision-support prototype intended to assist professional review, not replace a qualified clinician's judgment.",
-    image: '',
+    image: '/images/hospital.webp',
     links: [],
   },
   {
