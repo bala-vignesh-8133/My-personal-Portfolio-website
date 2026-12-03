@@ -45,7 +45,7 @@ const projects = [
     ],
     tech: ['Machine Learning', 'Computer Vision'],
     note: null,
-    image: '',
+    image: '/images/ramcoMills',
     links: [],
   },
 ]
